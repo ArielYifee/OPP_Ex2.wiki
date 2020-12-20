@@ -1,4 +1,4 @@
-## Part 1: The game platform - Directed Weighted Graph
+# Part 1: The game platform - Directed Weighted Graph
 
 In this part you can find algorithms that deal with solving various problems:
 
@@ -6,10 +6,10 @@ In this part you can find algorithms that deal with solving various problems:
 1. The length of the shortest path between two nodes.
 1. The list of nodes that are in the shortest path between two nodes.
 
-## Class Method
+# Class Method
 
 **class: DWGraph_DS**
-implements directed_weighted_graph 
+**implements directed_weighted_graph **
 
 private method: 
 
@@ -37,7 +37,7 @@ function:
 *   public int getMC() -  Returns the Mode Count - for testing changes in the graph.
     
 **class: DWGraph_DS**
-implements node_data
+**implements node_data**
 
 private method:
 
@@ -63,7 +63,7 @@ function:
 *  public void setTag(int t) - Allows setting the "tag" value for temporal marking a node - a common practice for marking by algorithms.
 	
 **class: Edge_Data**
-implements edge_data
+**implements edge_data**
 
 private method:
 
@@ -85,7 +85,7 @@ function:
 *  public void setTag(int t) - This method allows setting the "tag" value for temporal marking an edge - a common practice for marking by algorithms.
    
 **class: DWGraph_Algo** 
-implements dw_graph_algorithms 
+**implements dw_graph_algorithms **
 
 private method:
 
