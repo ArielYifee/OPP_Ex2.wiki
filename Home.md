@@ -1,6 +1,6 @@
 ## Pokémon Game
 
-![.](C:\Users\moria\Desktop)
+![.](https://koditips.com/wp-content/uploads/pokemon-kodi.jpg)
 
 The project is part of the object-oriented course JAVA language.
 
