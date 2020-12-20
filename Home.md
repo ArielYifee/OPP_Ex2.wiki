@@ -1,6 +1,6 @@
 ## Pokémon Game
 
-![](C:\Users\moria\Desktop)
+![.](C:\Users\moria\Desktop)
 
 The project is part of the object-oriented course JAVA language.
 
