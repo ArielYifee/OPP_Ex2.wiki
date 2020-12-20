@@ -1,6 +1,6 @@
 ## Part 2: The game constructor
 
- ****class: Arena 
+# class: Arena 
 This class represents a multi Agents Arena that moves on a graph - grabs Pokemons and avoid the Zombies.
 
 private and public method:
