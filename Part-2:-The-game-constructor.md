@@ -4,6 +4,8 @@
 
 ## Map Game 
 
+//pic of a map game//
+
 <pic of map game>
 
 ## Score
