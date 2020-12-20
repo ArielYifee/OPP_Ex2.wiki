@@ -41,18 +41,18 @@ function:
 
 private and public method:
 
-		public static final double EPS = 0.0001;
-		private static int _count = 0;
-		private static int _seed = 3331;
-		private int _id;
-		private geo_location _pos;
-		private double _speed;
-		private edge_data _curr_edge;
-		private node_data _curr_node;
-		private directed_weighted_graph _gg;
-		private CL_Pokemon _curr_fruit;
-		private long _sg_dt;
-		private double _value;
+	public static final double EPS = 0.0001;
+	private static int _count = 0;
+	private static int _seed = 3331;
+	private int _id;
+	private geo_location _pos;
+	private double _speed;
+	private edge_data _curr_edge;
+	private node_data _curr_node;
+	private directed_weighted_graph _gg;
+	private CL_Pokemon _curr_fruit;
+	private long _sg_dt;
+	private double _value;
 
 function:
  
