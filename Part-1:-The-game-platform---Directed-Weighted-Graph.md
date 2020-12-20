@@ -2,9 +2,9 @@
 
 In this part you can find algorithms that deal with solving various problems:
 
-1.Connectivity of the graph.
-2.The length of the shortest path between two nodes.
-3.The list of nodes that are in the shortest path between two nodes.
+1. Connectivity of the graph.
+1. The length of the shortest path between two nodes.
+1. The list of nodes that are in the shortest path between two nodes.
 
 ## Class Method
 
