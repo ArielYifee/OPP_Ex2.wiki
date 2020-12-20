@@ -7,6 +7,5 @@ The above project deals with the construction of the data structure Directed and
 Which will be a platform for the game "Find the Pokémon".
 
 The game is divided into two parts:
-
-*The game platform
-*The game construction
+* The game platform
+* The game construction
