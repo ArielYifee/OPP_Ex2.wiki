@@ -85,7 +85,7 @@ function:
 *  public void setTag(int t) - This method allows setting the "tag" value for temporal marking an edge - a common practice for marking by algorithms.
    
 **class: DWGraph_Algo** 
-**implements dw_graph_algorithms **
+**implements dw_graph_algorithms**
 
 private method:
 
