@@ -9,7 +9,7 @@ In this part you can find algorithms that deal with solving various problems:
 # Class Method
 
 **class: DWGraph_DS**
-**implements directed_weighted_graph **
+**implements directed_weighted_graph**
 
 private method: 
 
