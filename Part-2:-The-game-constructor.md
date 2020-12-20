@@ -37,7 +37,7 @@ function:
 * public static Range2Range w2f(directed_weighted_graph g, Range2D frame) 
 
 
-# class CL_Agent 
+# class: CL_Agent 
 
 private and public method:
 
@@ -77,6 +77,32 @@ function:
 * public void set_SDT(long ddtt) 
 * public edge_data get_curr_edge() 
 * public long get_sg_dt() 
+
+# class: CL_Pokemon 
+
+private and public method:
+
+	private edge_data _edge;
+	private double _value;
+	private int _type;
+	private Point3D _pos;
+	private double min_dist;
+	private int min_ro;
+
+function:
+
+* public CL_Pokemon(Point3D p, int t, double v, double s, edge_data e)
+* public static CL_Pokemon init_from_json(String json) 
+* public String toString() 
+* public edge_data get_edge()
+* public void set_edge(edge_data _edge) 
+* public Point3D getLocation() 
+* public int getType() 
+* public double getValue()
+* public double getMin_dist() 
+* public void setMin_dist(double mid_dist) 
+* public int getMin_ro() 
+* public void setMin_ro(int min_ro) 
 
 
 ## Map Game 
