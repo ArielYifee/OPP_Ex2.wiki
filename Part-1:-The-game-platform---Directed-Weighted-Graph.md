@@ -13,11 +13,11 @@ implements directed_weighted_graph
 
 private method: 
 
-    HashMap<Integer, HashMap<Integer, edge_data>> Edges white
-    HashMap<Integer, HashMap<Integer, edge_data>> Reverse Edges white 
-    HashMap<Integer, node_data> Varticals 
-    int edgeS
-    int MC
+    HashMap<Integer, HashMap<Integer, edge_data>> Edges white;
+    HashMap<Integer, HashMap<Integer, edge_data>> Reverse Edges white;
+    HashMap<Integer, node_data> Varticals;
+    int edgeS;
+    int MC;
 	
 function:
 
@@ -41,12 +41,12 @@ implements node_data
 
 private method:
 
-    geo_location location
-    String Info
-    int key 
-	int Tag
-    double Weight
-    int index
+    geo_location location;
+    String Info;
+    int key;
+    int Tag;
+    double Weight;
+    int index;
 	
 function:
 
@@ -67,11 +67,11 @@ implements edge_data
 
 private method:
 
-    int src
-    int dest
-    int tag
-    double weight
-    String info 
+    int src;
+    int dest;
+    int tag;
+    double weight;
+    String info; 
 	
 function:
 
